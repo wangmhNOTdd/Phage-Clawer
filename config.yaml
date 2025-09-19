@@ -1,0 +1,27 @@
+# 配置文件
+search:
+  keywords: ["phage", "bacteriophage", "phage therapy", "phage biology"]
+  max_results: 100  # 每次搜索的最大结果数
+  date_range:
+    start: "2020/01/01"  # 开始日期 (YYYY/MM/DD)
+    end: ""  # 结束日期，空字符串表示今天
+  
+download:
+  max_concurrent: 5  # 最大并发下载数
+  retry_attempts: 3  # 下载失败重试次数
+  delay_between_requests: 1.0  # 请求间隔(秒)
+  
+output:
+  download_dir: "./downloads"  # 下载目录
+  data_dir: "./data"  # 元数据目录
+  logs_dir: "./logs"  # 日志目录
+  
+logging:
+  level: "INFO"  # DEBUG, INFO, WARNING, ERROR
+  max_file_size: "10MB"  # 日志文件最大大小
+  backup_count: 5  # 保留的日志文件数量
+
+api:
+  email: ""  # 建议填写邮箱用于API访问
+  api_key: ""  # 可选的NCBI API密钥
+  base_delay: 0.5  # API请求基础延迟
